@@ -1,0 +1,2 @@
+# Minimal spec. For the exact tested versions use requirements-lock.txt (install.sh default).
+lerobot[async,groot]==0.6.1
